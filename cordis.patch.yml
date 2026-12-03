@@ -1,0 +1,11 @@
+# Register the Qoder provider without changing the profile's default model.
+# PAT is configured in the plugin's settings card (or via environment
+# variable); no OAuth flow is started by the plugin itself.
+#
+# Fork identity: `id` is the unscoped `dsh-connect-qoder-bili`: it is the entry
+# id, the settings namespace (`settingsNamespaceOf`), and the `/plugins/<id>/…`
+# route prefix. Using a distinct id/name prevents route/provider collisions
+# with the upstream `dsh-connect-qoder` plugin when both are installed.
+- insert:
+    - id: dsh-connect-qoder-bili
+      name: 'dsh-connect-qoder-bili'
